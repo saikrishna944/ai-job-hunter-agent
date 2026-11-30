@@ -113,7 +113,7 @@ async def main():
     )
 
     print("\n" + "="*65)
-    print("  🤖 MULTI-ROLE JOB HUNTING AGENT (Google ADK + Gemini 3.5 Flash)")
+    print("  🤖 JOB HUNTER AGENT — Saikrishna")
     print(f"  Target City: {JOB_LOCATION}")
     print("="*65)
     print("  Common roles you can search:")

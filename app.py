@@ -72,7 +72,7 @@ GUIDELINES:
     ],
 )
 
-app = FastAPI(title="AI Job Hunter")
+app = FastAPI(title="Job Hunter Agent - Saikrishna")
 
 # Mount static files
 static_dir = os.path.join(BASE_DIR, "static")
@@ -230,7 +230,7 @@ async def tailor_api(req: TailorRequest):
 if __name__ == "__main__":
     import uvicorn
     print("\n" + "="*60)
-    print("  🚀 Launching AI Job Hunter Web Interface on http://localhost:8000")
+    print("  🚀 Launching Job Hunter Agent - Saikrishna on http://localhost:8000")
     print("  Browser will open automatically...")
     print("="*60 + "\n")
     uvicorn.run("app:app", host="127.0.0.1", port=8000, reload=False)

@@ -1,7 +1,7 @@
 @echo off
-title AI Job Hunter Agent
+title Job Hunter Agent - Saikrishna
 echo =========================================================
-echo       Starting AI Job Hunter Agent (Web Chat UI)
+echo       Job Hunter Agent - Saikrishna (Web Chat UI)
 echo =========================================================
 echo.
 echo Launching your local ChatGPT/Gemini-style chat window...

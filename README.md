@@ -1,6 +1,6 @@
-# 🤖 Multi-Role Job Hunting Agent (Hyderabad & Beyond)
+# 🤖 Job Hunter Agent — Saikrishna
 
-An autonomous AI agent powered by **Google ADK + Gemini 3.5 Flash** that prompts you for whichever role you are currently targeting, searches live listings, evaluates matches, tailors your Rezi.ai resume, opens the application in your browser, and logs everything to CSV.
+An autonomous AI agent powered by **Google ADK + Gemini 3.1 Flash-Lite** that prompts you for whichever role you are currently targeting, searches live listings, evaluates matches, tailors your Rezi.ai resume, opens the application in your browser, and logs everything to CSV.
 
 ---
 
