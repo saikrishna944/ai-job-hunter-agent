@@ -1,0 +1,56 @@
+# ─── EDIT THIS FILE with your ACTUAL skills and experience ───────────────────
+# The AI uses this to score job fit, so the more detail you add, the better.
+
+Name: [Your Name]
+Target Role: DevOps / Cloud Engineer
+Experience: 3 years (Mid-level)
+Location: Hyderabad, India
+
+TECHNICAL SKILLS:
+Cloud Platforms:
+  - AWS (EC2, S3, RDS, Lambda, IAM, CloudWatch, VPC)
+  - GCP / Azure [remove whichever you don't use]
+
+Containers & Orchestration:
+  - Docker
+  - Kubernetes (kubectl, Helm, deployments, services)
+
+CI/CD:
+  - Jenkins
+  - GitHub Actions
+  - GitLab CI/CD
+
+Infrastructure as Code (IaC):
+  - Terraform
+  - Ansible
+  - CloudFormation [if applicable]
+
+Monitoring & Logging:
+  - Prometheus + Grafana
+  - ELK Stack (Elasticsearch, Logstash, Kibana)
+  - Datadog / New Relic [if applicable]
+
+Scripting & Programming:
+  - Python
+  - Bash / Shell scripting
+  - YAML / JSON
+
+Version Control:
+  - Git, GitHub, GitLab, Bitbucket
+
+Operating Systems:
+  - Linux (Ubuntu, CentOS, RHEL)
+  - Windows Server [if applicable]
+
+SOFT SKILLS:
+- Strong troubleshooting and incident response
+- Experience with Agile/Scrum teams
+- Good communication across dev and ops teams
+
+PREFERRED JOB DETAILS:
+- Job Type: Full-time
+- Work Mode: Hybrid / Remote preferred
+- Company Size: Startup, Mid-size, or Product-based
+- Notice Period: [Add yours, e.g., 30 days / Immediate]
+
+# ─────────────────────────────────────────────────────────────────────────────

@@ -1,0 +1,10 @@
+python-jobspy
+google-genai
+google-adk
+fastapi
+uvicorn
+requests
+playwright
+rich
+pandas
+python-dotenv
